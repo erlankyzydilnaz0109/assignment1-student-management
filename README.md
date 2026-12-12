@@ -36,6 +36,5 @@ java Main
 ![Program output](docs/screenshots/output.png)
 
 ## E. Reflection
-## E. Reflection
 In this assignment I learned how to create classes and objects in Java. I learned that data should be private and that getters and setters help to control it. I also learned how to use arrays and loops to work with many students. In addition, I learned the basics of Git and GitHub.
 The hardest part for me was setting up Git and finding errors in the code. Encapsulation is useful because it protects data. For example, the program does not allow a GPA of 5.0. OOP makes the code clear and easy to change.
